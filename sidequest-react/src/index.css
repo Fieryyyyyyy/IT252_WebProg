@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *, .dark-mode, .dark-mode *));
+
+@theme {
+  --color-brandBg: #F8F9FA;
+  --color-brandAccent1: #C1A99F;
+  --color-brandAccent2: #AFB8CA;
+  --color-brandDanger: #D86E77;
+  --color-brandSuccess: #C0D5B9;
+  --color-brandMuted: #E4D4D3;
+  --color-brandWarning: #F2ECC4;
+  --color-brandDark: #1E293B;
+  --color-brandCard: #FFFFFF;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #AFB8CA;
+  border-radius: 4px;
+}
+
+.vibrant-bg {
+  background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 50%, #e0c3fc 100%);
+  background-attachment: fixed;
+}
+
+.vibrant-bg-dark {
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%);
+  background-attachment: fixed;
+}
+
+.dark header,
+.dark header h1,
+.dark header h2,
+.dark header h3,
+.dark header h4,
+.dark header h5,
+.dark header h6,
+.dark header span {
+  color: #ffffff;
+}
+
+.card-glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+.dark .card-glass {
+  background: rgba(30, 41, 59, 0.75);
+  backdrop-filter: blur(8px);
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
